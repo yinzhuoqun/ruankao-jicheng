@@ -1,6 +1,6 @@
 {
   "start_date": "2026-05-28",
-  "current_day": 2,
+  "current_day": 3,
   "total_days": 30,
   "daily_records": {
     "1": {
@@ -20,12 +20,21 @@
       "correct_count": 3,
       "accuracy_rate": 60,
       "weak_points": ["ITIL各阶段流程归属", "集成技术分类"]
+    },
+    "3": {
+      "status": "completed",
+      "date": "2026-05-28",
+      "title": "专业技术知识（网络与存储）",
+      "quiz_count": 5,
+      "correct_count": 5,
+      "accuracy_rate": 100,
+      "weak_points": []
     }
   },
   "weak_points": ["ITIL各阶段流程归属", "集成技术分类"],
   "overall_stats": {
-    "total_quiz_questions": 10,
-    "total_correct": 8,
-    "accuracy_rate": 80
+    "total_quiz_questions": 15,
+    "total_correct": 13,
+    "accuracy_rate": 86.7
   }
 }
