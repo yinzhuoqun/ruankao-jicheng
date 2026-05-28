@@ -1,0 +1,12 @@
+{
+  "start_date": "",
+  "current_day": 1,
+  "total_days": 30,
+  "daily_records": {},
+  "weak_points": [],
+  "overall_stats": {
+    "total_quiz_questions": 0,
+    "total_correct": 0,
+    "accuracy_rate": 0
+  }
+}
