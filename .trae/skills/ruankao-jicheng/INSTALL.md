@@ -2,7 +2,7 @@
 
 ## 安装步骤
 
-本 Skill 已内置在项目的 `.trae/skills/ruankao-jicheng/` 目录下，无需额外安装。
+本 Skill 已内置在项目的 `.trae/skills/ruankao-jicheng2/` 目录下，无需额外安装。
 
 ## 启用 Skill
 

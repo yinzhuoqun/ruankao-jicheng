@@ -1,12 +1,31 @@
 {
-  "start_date": "",
-  "current_day": 1,
+  "start_date": "2026-05-28",
+  "current_day": 2,
   "total_days": 30,
-  "daily_records": {},
-  "weak_points": [],
+  "daily_records": {
+    "1": {
+      "status": "completed",
+      "date": "2026-05-28",
+      "title": "信息化知识（上）",
+      "quiz_count": 5,
+      "correct_count": 5,
+      "accuracy_rate": 100,
+      "weak_points": []
+    },
+    "2": {
+      "status": "completed",
+      "date": "2026-05-28",
+      "title": "信息化知识（下）+ 信息系统集成与服务管理",
+      "quiz_count": 5,
+      "correct_count": 3,
+      "accuracy_rate": 60,
+      "weak_points": ["ITIL各阶段流程归属", "集成技术分类"]
+    }
+  },
+  "weak_points": ["ITIL各阶段流程归属", "集成技术分类"],
   "overall_stats": {
-    "total_quiz_questions": 0,
-    "total_correct": 0,
-    "accuracy_rate": 0
+    "total_quiz_questions": 10,
+    "total_correct": 8,
+    "accuracy_rate": 80
   }
 }
