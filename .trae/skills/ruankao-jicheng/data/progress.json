@@ -1,49 +1,14 @@
 {
   "start_date": "2026-05-28",
-  "current_day": 4,
+  "current_day": 5,
   "total_days": 30,
   "daily_records": {
-    "1": {
-      "status": "completed",
-      "date": "2026-05-28",
-      "title": "信息化知识（上）",
-      "quiz_count": 5,
-      "correct_count": 5,
-      "accuracy_rate": 100,
-      "weak_points": []
-    },
-    "2": {
-      "status": "completed",
-      "date": "2026-05-28",
-      "title": "信息化知识（下）+ 信息系统集成与服务管理",
-      "quiz_count": 5,
-      "correct_count": 3,
-      "accuracy_rate": 60,
-      "weak_points": ["ITIL各阶段流程归属", "集成技术分类"]
-    },
-    "3": {
-      "status": "completed",
-      "date": "2026-05-28",
-      "title": "专业技术知识（网络与存储）",
-      "quiz_count": 5,
-      "correct_count": 5,
-      "accuracy_rate": 100,
-      "weak_points": []
-    },
-    "4": {
-      "status": "completed",
-      "date": "2026-05-28",
-      "title": "专业技术知识（数据库 + 中间件 + 软件工程）",
-      "quiz_count": 5,
-      "correct_count": 3,
-      "accuracy_rate": 60,
-      "weak_points": ["2NF与3NF区分", "静态测试与白盒测试区分"]
-    }
+    "1": { "status": "completed", "date": "2026-05-28", "title": "信息化知识（上）", "quiz_count": 5, "correct_count": 5, "accuracy_rate": 100, "weak_points": [] },
+    "2": { "status": "completed", "date": "2026-05-28", "title": "信息化知识（下）+ 信息系统集成与服务管理", "quiz_count": 5, "correct_count": 3, "accuracy_rate": 60, "weak_points": ["ITIL各阶段流程归属", "集成技术分类"] },
+    "3": { "status": "completed", "date": "2026-05-28", "title": "专业技术知识（网络与存储）", "quiz_count": 5, "correct_count": 5, "accuracy_rate": 100, "weak_points": [] },
+    "4": { "status": "completed", "date": "2026-05-28", "title": "专业技术知识（数据库 + 中间件 + 软件工程）", "quiz_count": 5, "correct_count": 3, "accuracy_rate": 60, "weak_points": ["2NF与3NF区分", "静态测试与白盒测试区分"] },
+    "5": { "status": "completed", "date": "2026-05-28", "title": "项目管理一般知识 + 立项管理", "quiz_count": 5, "correct_count": 4, "accuracy_rate": 80, "weak_points": ["生命周期风险变化规律"] }
   },
-  "weak_points": ["ITIL各阶段流程归属", "集成技术分类", "2NF与3NF区分", "静态测试与白盒测试区分"],
-  "overall_stats": {
-    "total_quiz_questions": 20,
-    "total_correct": 16,
-    "accuracy_rate": 80
-  }
+  "weak_points": ["ITIL各阶段流程归属", "集成技术分类", "2NF与3NF区分", "静态测试与白盒测试区分", "生命周期风险变化规律"],
+  "overall_stats": { "total_quiz_questions": 25, "total_correct": 20, "accuracy_rate": 80 }
 }
