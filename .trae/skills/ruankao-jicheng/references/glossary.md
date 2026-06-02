@@ -151,3 +151,49 @@
 | OLTP (Online Transaction Processing) | 联机事务处理 | 日常事务处理 |
 | UML (Unified Modeling Language) | 统一建模语言 | 面向对象建模标准 |
 | SOA (Service-Oriented Architecture) | 面向服务架构 | 服务化架构风格 |
+| CMMI (Capability Maturity Model Integration) | 能力成熟度模型集成 | 五级：初始→已管理→已定义→量化管理→优化 |
+| CI/CD (Continuous Integration/Continuous Delivery) | 持续集成/持续交付 | 自动化构建交付流水线 |
+
+## 信息系统架构与云原生
+
+| 英文 | 中文 | 说明 |
+|------|------|------|
+| SDN (Software-Defined Networking) | 软件定义网络 | 控制面与数据面分离 |
+| IaaS (Infrastructure as a Service) | 基础设施即服务 | 云计算底层 |
+| PaaS (Platform as a Service) | 平台即服务 | 云计算中间层 |
+| SaaS (Software as a Service) | 软件即服务 | 云计算顶层 |
+| Docker | 容器引擎 | 轻量级虚拟化 |
+| Kubernetes (K8s) | 容器编排平台 | 自动部署/扩展/管理 |
+| Istio | 服务网格 | 微服务治理 |
+| DevOps | 开发运维一体化 | 开发+运维协作模式 |
+| Microservices | 微服务 | 小型独立服务架构 |
+| ESB (Enterprise Service Bus) | 企业服务总线 | 集成中间件 |
+
+## 数据工程
+
+| 英文 | 中文 | 说明 |
+|------|------|------|
+| RPO (Recovery Point Objective) | 恢复点目标 | 可容忍的数据丢失量 |
+| RTO (Recovery Time Objective) | 恢复时间目标 | 可容忍的停机时间 |
+| Data Warehouse | 数据仓库 | 面向主题、集成、稳定、时变 |
+| Data Lake | 数据湖 | 原始数据存储 |
+| Data Masking | 数据脱敏 | 敏感数据变形保护 |
+| Data Mining | 数据挖掘 | 分类/聚类/关联/回归 |
+| Metadata | 元数据 | 描述数据的数据 |
+| QFD (Quality Function Deployment) | 质量功能部署 | 需求转化为设计规格 |
+
+## 信息技术服务
+
+| 英文 | 中文 | 说明 |
+|------|------|------|
+| ITSS (Information Technology Service Standards) | 信息技术服务标准 | 中国IT服务标准体系 |
+| PPTR | 四要素 | People人员/Process流程/Technology技术/Resource资源 |
+| SLA (Service Level Agreement) | 服务等级协议 | 服务水平约定 |
+
+## 信息安全工程
+
+| 英文 | 中文 | 说明 |
+|------|------|------|
+| ISMS (Information Security Management System) | 信息安全管理体系 | ISO 27001 |
+| ISSE-CMM | 系统安全工程能力成熟度模型 | 5个能力级别 |
+| MLS (Multi-Level Security) | 多级安全 | 安全等级保护 |
