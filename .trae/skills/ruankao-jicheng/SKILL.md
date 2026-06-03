@@ -390,6 +390,8 @@ description: "中级系统集成项目管理工程师(第3版)考试辅导。提
 | `study-plan/week4.md` | Day 22–28 综合冲刺（分模块复习 + 模拟考试） |
 | `study-plan/sprint.md` | Day 29–30 全真模考 + 押题速记 |
 | `learning-records/` | 每日学习归档（内容 + 题目 + 答案 + 讲评） |
+| `learning-contents/` | 每日学习资料详细（Day1-Day30，包含模拟考试等）模拟考试等） |
+| `data/progress.json` | 每日学习进度记录 |
 
 ---
 

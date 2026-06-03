@@ -112,6 +112,29 @@ ruankao Day 1
 
 ---
 
+### 四、参考资料索引
+
+| 文件 | 用途 |
+|------|------|
+| `references/syllabus.md` | 考试大纲与考试形式 |
+| `references/chapter-summaries.md` | 各章节重点速记 |
+| `references/exam-questions.md` | 历年真题与解析 + 错题本模板 |
+| `references/mock-exam.md` | 完整模拟卷（基础知识 + 案例分析） |
+| `references/answer-templates.md` | 案例答题模板（含计算题模板） |
+| `references/laws-and-standards.md` | 必考法律法规与标准清单 |
+| `references/mnemonics.md` | 记忆口诀与速记卡 |
+| `references/glossary.md` | 中英文术语对照表 |
+| `study-plan/README.md` | 30 天学习计划总览 |
+| `study-plan/week1.md` | Day 1–7 IT技术基础（第1-6章：信息化+信息技术+IT服务+架构+软件+数据） |
+| `study-plan/week2.md` | Day 8–14 IT技术完成+项目管理核心（第7-11章：集成+安全+概论+启动+规划过程组） |
+| `study-plan/week3.md` | Day 15–21 过程组深化+支撑知识（第12-18章：执行/监控/收尾+组织保障+监理+法规+道德+计算题专题） |
+| `study-plan/week4.md` | Day 22–28 综合冲刺（分模块复习 + 模拟考试） |
+| `study-plan/sprint.md` | Day 29–30 全真模考 + 押题速记 |
+| `learning-records/` | 每日学习归档（内容 + 题目 + 答案 + 讲评） |
+| `learning-contents/` | 每日学习资料详细（Day1-Day30，包含模拟考试等）模拟考试等） |
+| `data/progress.json` | 每日学习进度记录 |
+
+
 ## 🎯 六种考试辅助模式
 
 | 模式 | 指令 | 功能 |
