@@ -1,5 +1,5 @@
 {
-  "currentDay": 3,
+  "currentDay": 4,
   "startDate": "2026-06-03",
   "lastStudyDate": "2026-06-03",
   "days": {
@@ -32,6 +32,16 @@
       "accuracy": 1.0,
       "weakPoints": [],
       "notes": "Day 3 全对，ITSS 5.0已更正为6大类别，质量模型已补充5特性15子特性"
+    },
+    "4": {
+      "date": "2026-06-03",
+      "chapter": "第4章(上) 信息系统架构",
+      "status": "completed",
+      "score": 5,
+      "total": 5,
+      "accuracy": 1.0,
+      "weakPoints": [],
+      "notes": "Day 4 全对，架构设计原则、架构分类、应用架构原则、数据架构原则均已按教材更正"
     }
   }
 }
