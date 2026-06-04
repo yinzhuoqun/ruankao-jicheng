@@ -1,5 +1,5 @@
 {
-  "currentDay": 2,
+  "currentDay": 3,
   "startDate": "2026-06-03",
   "lastStudyDate": "2026-06-03",
   "days": {
@@ -22,6 +22,16 @@
       "accuracy": 0.6,
       "weakPoints": ["大数据5V特征辨析(Visualization干扰项)", "5G三大场景按核心指标区分"],
       "notes": "错第3题(5V含Value不含Visualization)和第4题(URLLC对应低延迟场景)"
+    },
+    "3": {
+      "date": "2026-06-03",
+      "chapter": "第3章 信息技术服务",
+      "status": "completed",
+      "score": 5,
+      "total": 5,
+      "accuracy": 1.0,
+      "weakPoints": [],
+      "notes": "Day 3 全对，ITSS 5.0已更正为6大类别，质量模型已补充5特性15子特性"
     }
   }
 }
