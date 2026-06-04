@@ -41,32 +41,47 @@
 
 ### 第1题
 物联网的三层架构从下到上依次是（ ）。
+
 A. 感知层→应用层→网络层　B. 网络层→感知层→应用层　C. 感知层→网络层→应用层　D. 应用层→网络层→感知层
+
 **正确答案：C**
+
 **用户答案：C** ✅
 
 ### 第2题
 云计算中，提供完整应用软件供用户直接使用的服务模式是（ ）。
+
 A. IaaS　B. PaaS　C. SaaS　D. DaaS
+
 **正确答案：C**
+
 **用户答案：C** ✅
 
 ### 第3题
 大数据的5V特征不包括（ ）。
+
 A. Volume　B. Velocity　C. Visualization　D. Value
+
 **正确答案：C**（Visualization不是5V之一，5V为Volume/Velocity/Variety/Veracity/Value）
+
 **用户答案：D** ❌
 
 ### 第4题
 5G中适用于自动驾驶、远程手术的场景是（ ）。
+
 A. eMBB　B. URLLC　C. mMTC　D. NB-IoT
+
 **正确答案：B**（URLLC=超可靠低延迟通信，适用于自动驾驶、远程手术等低延迟场景）
+
 **用户答案：C** ❌
 
 ### 第5题
 下列存储技术中，通过高速光纤网络提供块级存储的是（ ）。
+
 A. DAS　B. NAS　C. SAN　D. RAID
+
 **正确答案：C**
+
 **用户答案：C** ✅
 
 ## 讲评反馈
