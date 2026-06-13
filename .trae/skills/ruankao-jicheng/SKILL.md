@@ -452,7 +452,7 @@ description: "中级系统集成项目管理工程师(第3版)考试辅导。提
 
 | 序号 | 文件 | 用途 | 内容 |
 |------|------|------|------|
-| 1 | `learning-records/day{N}.md` | 学习记录 | 学习日期、章节、得分率、口诀记录、每题题目与答案、用户原始回答、讲评反馈、错题本条目、薄弱点、次日预习提示 |
+| 1 | `learning-records/day{N}.md` | 学习记录 | 学习日期、章节、得分率、口诀记录、每题题目与答案、用户原始回答、讲评反馈、**错题本（含完整题目+全部选项+我的答案标注+正确答案标注+详细解析+错因分析）**、薄弱点、次日预习提示 |
 | 2 | `learning-contents/day{N}.md` | 详细学习内容 | 当日全部知识点的完整展开（含定义、分类、对比表、详解）、混淆点汇总、口诀汇总 |
 | 3 | `data/progress.json` | 学习进度 | currentDay、days[N].date/status/score/total/accuracy/weakPoints/notes |
 
