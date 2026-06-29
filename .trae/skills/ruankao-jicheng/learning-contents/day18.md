@@ -74,17 +74,17 @@ LS = LF - 工期
 
 ### 2. 核心公式全表
 
-| 公式 | 计算 | 判定 |
-|---|---|---|
-| **SV** = EV - PV | 进度偏差 | >0提前 <0延后 |
-| **CV** = EV - AC | 成本偏差 | >0节约 <0超支 |
-| **SPI** = EV / PV | 进度绩效指数 | >1提前 <1延后 |
-| **CPI** = EV / AC | 成本绩效指数 | >1节约 <1超支 |
-| **EAC** = BAC / CPI | 完工估算(典型) | 按当前绩效继续 |
-| **ETC** = EAC - AC | 完工尚需估算(典型) | — |
-| **ETC** = BAC - EV | 完工尚需估算(非典型) | 后续按计划 |
-| **VAC** = BAC - EAC | 完工偏差 | >0节约 |
-| **TCPI** = (BAC-EV)/(BAC-AC) | 完工尚需绩效指数 | — |
+| 缩写 | 英文全称 | 中文名称 | 公式 | 判定 |
+|---|---|---|---|---|
+| **SV** | Schedule Variance | 进度偏差 | SV = EV - PV | >0提前 <0延后 |
+| **CV** | Cost Variance | 成本偏差 | CV = EV - AC | >0节约 <0超支 |
+| **SPI** | Schedule Performance Index | 进度绩效指数 | SPI = EV / PV | >1提前 <1延后 |
+| **CPI** | Cost Performance Index | 成本绩效指数 | CPI = EV / AC | >1节约 <1超支 |
+| **EAC** | Estimate at Completion | 完工估算 | EAC = BAC / CPI (典型) | 按当前绩效继续 |
+| **ETC** | Estimate to Complete | 完工尚需估算 | ETC = EAC - AC (典型) | — |
+| **ETC** | Estimate to Complete | 完工尚需估算 | ETC = BAC - EV (非典型) | 后续按计划 |
+| **VAC** | Variance at Completion | 完工偏差 | VAC = BAC - EAC | >0节约 |
+| **TCPI** | To-Complete Performance Index | 完工尚需绩效指数 | TCPI = (BAC-EV)/(BAC-AC) | — |
 
 > 口诀：**EV是老大，偏差做减法，指数做除法**
 
@@ -122,7 +122,7 @@ LS = LF - 工期
 
 n为干系人总数（含项目经理）。增加1人新增渠道 = 原有人数。
 
-### 3. EMV期望货币值
+### 3. EMV（Expected Monetary Value，期望货币值）
 
 ```
 EMV = 概率 × 影响（金额）
