@@ -180,9 +180,9 @@ ruankao Day 1
 
 1. 本项目为个人学习备考辅助工具，请勿用于商业传播
 2. 记忆口诀和答题模板仅供参考，实际考试需结合题意灵活作答
-3. 建议在考前至少完成2套完整模拟卷，熟悉考试节奏
+3. 建议在考前至少完成 2 套完整模拟卷，熟悉考试节奏
 4. 学习记录会保存于本地，可随时查看历史进度
-5. 学习内容通过 模型（GLM 5.2、Deepseek v4 Pro） + 人工纠错增加 形成。
+5. 学习内容通过 模型（GLM 5.2、Deepseek v4 Pro） + 人工纠错补充知识点 形成。
 
 ---
 
@@ -196,6 +196,10 @@ ruankao Day 1
 
 - 提交 Issue：https://gitee.com/yinzhuoqun/ruankao-jicheng/issues
 - 欢迎 Star ⭐ 支持本项目
+
+
+## 🏮 感谢
+- [羽仪老师（师从羽仪老师）](https://v.douyin.com/3CCpvahbhQA/)
 
 ---
 
