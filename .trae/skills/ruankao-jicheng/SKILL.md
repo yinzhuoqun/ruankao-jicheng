@@ -401,7 +401,7 @@ description: "中级系统集成项目管理工程师(第3版)考试辅导。提
 | `study-plan/week4.md` | Day 22–28 综合冲刺（分模块复习 + 模拟考试） |
 | `study-plan/sprint.md` | Day 29–30 全真模考 + 押题速记 |
 | `learning-records/` | 每日学习归档（内容 + 题目 + 答案 + 讲评） |
-| `learning-contents/` | 每日学习资料详细（Day1-Day30，包含模拟考试等）模拟考试等） |
+| `learning-contents/` | 每日学习资料详细（文件命名格式：`day{N}_第X章_章节名.md`，如 `day1_第1章_信息化发展.md`） |
 | `data/progress.json` | 每日学习进度记录 |
 
 ---
@@ -453,7 +453,7 @@ description: "中级系统集成项目管理工程师(第3版)考试辅导。提
 | 序号 | 文件 | 用途 | 内容 |
 |------|------|------|------|
 | 1 | `learning-records/day{N}.md` | 学习记录 | 学习日期、章节、得分率、口诀记录、每题题目与答案、用户原始回答、讲评反馈、**错题本（含完整题目+全部选项+我的答案标注+正确答案标注+详细解析+错因分析）**、薄弱点、次日预习提示 |
-| 2 | `learning-contents/day{N}.md` | 详细学习内容 | 当日全部知识点的完整展开（含定义、分类、对比表、详解）、混淆点汇总、口诀汇总 |
+| 2 | `learning-contents/day{N}_第X章_章节名.md` | 详细学习内容 | 当日全部知识点的完整展开（含定义、分类、对比表、详解）、混淆点汇总、口诀汇总 |
 | 3 | `data/progress.json` | 学习进度 | currentDay、days[N].date/status/score/total/accuracy/weakPoints/notes |
 
 **更新流程**：
@@ -466,3 +466,4 @@ description: "中级系统集成项目管理工程师(第3版)考试辅导。提
 - 如果文件已存在则覆盖更新
 - `learning-contents/` 和 `data/` 目录不存在时需先创建
 - `progress.json` 结构保持向后兼容，新增 Day 时追加到 `days` 对象中
+- **`learning-contents/` 文件命名规则**：必须使用 `day{N}_第X章_章节名.md` 格式（如 `day1_第1章_信息化发展.md`），跨章内容用 `第X-Y章` 表示（如 `day12_第10-11章_启动与规划过程组范围管理.md`），非章节内容省略章号（如 `day18_计算题专题_关键路径与挣值分析.md`）
