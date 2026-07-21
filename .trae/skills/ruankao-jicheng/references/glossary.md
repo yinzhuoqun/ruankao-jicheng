@@ -8,7 +8,7 @@
 | Program | 项目集 | 一组相互关联的项目 |
 | Portfolio | 项目组合 | 为实现战略目标而组合的项目 |
 | Project Management | 项目管理 | 运用知识、技能、工具和技术 |
-| PMO | 项目管理办公室 | 标准化项目治理 |
+| PMO (Project Management Office) | 项目管理办公室 | 标准化项目治理 |
 | Project Charter | 项目章程 | 正式批准项目的文件 |
 | Project Management Plan | 项目管理计划 | 综合计划文件 |
 | Deliverable | 可交付成果 | 项目产出的产品/服务 |
@@ -177,7 +177,7 @@
 | Develop Team | 建设团队 | 提升团队能力和互动 |
 | Manage Team | 管理团队 | 跟踪团队绩效，解决冲突 |
 | Control Resources | 控制资源 | 监督资源使用 |
-| RACI | RACI矩阵 | R执行/A负责/C咨询/I知情 |
+| RACI (Responsible/Accountable/Consulted/Informed) | RACI矩阵 | R执行/A负责/C咨询/I知情 |
 | RAM (Responsibility Assignment Matrix) | 责任分配矩阵 | 分配工作职责 |
 | OBS (Organizational Breakdown Structure) | 组织分解结构 | 按部门层级分解 |
 | Tuckman Ladder | 塔克曼五阶段 | 形成->震荡->规范->成熟->解散 |
@@ -233,7 +233,7 @@
 | Fallback Plan | 弹回计划 | 应急计划失效的备选方案 |
 | Residual Risk | 残余风险 | 应对后剩余的风险 |
 | Secondary Risk | 次生风险 | 应对措施带来的新风险 |
-| SWOT | SWOT分析 | 优势/劣势/机会/威胁 |
+| SWOT (Strengths/Weaknesses/Opportunities/Threats) | SWOT分析 | 优势/劣势/机会/威胁 |
 | Avoid / Transfer / Mitigate / Accept | 规避/转移/减轻/接受 | 威胁应对四策略 |
 | Exploit / Share / Enhance / Accept | 开拓/分享/提高/接受 | 机会应对四策略 |
 | identifying analyzing and responding to risks | 识别分析和应对风险 | 风险管理核心动作（填空题眼） |
@@ -399,7 +399,7 @@
 | Docker | 容器引擎 | 轻量级虚拟化 |
 | Kubernetes (K8s) | 容器编排平台 | 自动部署/扩展/管理 |
 | Istio | 服务网格 | 微服务治理 |
-| DevOps | 开发运维一体化 | 开发+运维协作模式 |
+| DevOps (Development + Operations) | 开发运维一体化 | 开发+运维协作模式 |
 | Microservices | 微服务 | 小型独立服务架构 |
 | ESB (Enterprise Service Bus) | 企业服务总线 | 集成中间件 |
 
@@ -421,7 +421,7 @@
 | 英文 | 中文 | 说明 |
 |------|------|------|
 | ITSS (Information Technology Service Standards) | 信息技术服务标准 | 中国IT服务标准体系 |
-| PPTR | 四要素 | People人员/Process流程/Technology技术/Resource资源 |
+| PPTR (People/Process/Technology/Resource) | 四要素 | People人员/Process流程/Technology技术/Resource资源 |
 | SLA (Service Level Agreement) | 服务等级协议 | 服务水平约定 |
 
 ## 信息安全工程
@@ -429,7 +429,7 @@
 | 英文 | 中文 | 说明 |
 |------|------|------|
 | ISMS (Information Security Management System) | 信息安全管理体系 | ISO 27001 |
-| ISSE-CMM | 系统安全工程能力成熟度模型 | 5个能力级别 |
+| ISSE-CMM (Information Systems Security Engineering Capability Maturity Model) | 系统安全工程能力成熟度模型 | 5个能力级别 |
 | MLS (Multi-Level Security) | 多级安全 | 安全等级保护 |
 
 ## 新一代信息技术
@@ -443,13 +443,13 @@
 | Cloud Computing | 云计算 | IaaS/PaaS/SaaS三种服务模式 |
 | Artificial Intelligence (AI) | 人工智能 | 机器学习/深度学习/NLP |
 | Machine Learning | 机器学习 | 监督/无监督/强化学习 |
-| Deep Learning | 深度学习 | CNN/RNN/Transformer |
+| Deep Learning | 深度学习 | CNN(Convolutional Neural Network)/RNN(Recurrent Neural Network)/Transformer |
 | NLP (Natural Language Processing) | 自然语言处理 | 文本理解与生成 |
 | Blockchain | 区块链 | 去中心化、共识机制、智能合约 |
 | PoW (Proof of Work) | 工作量证明 | 比特币共识机制 |
 | PoS (Proof of Stake) | 权益证明 | 以太坊共识机制 |
 | Smart Contract | 智能合约 | 自动执行的代码合约 |
-| 5G | 第五代移动通信 | eMBB/URLLC/mMTC三大场景 |
+| 5G (5th Generation Mobile Networks) | 第五代移动通信 | eMBB/URLLC/mMTC三大场景 |
 | eMBB (Enhanced Mobile Broadband) | 增强移动宽带 | 大带宽/视频应用 |
 | URLLC (Ultra-Reliable Low-Latency Communications) | 超可靠低延迟通信 | 自动驾驶/远程手术 |
 | mMTC (Massive Machine Type Communications) | 大规模机器通信 | 物联网大连接 |
@@ -491,8 +491,8 @@
 | 英文 | 中文 | 说明 |
 |------|------|------|
 | OSI (Open Systems Interconnection) | 开放系统互连参考模型 | 七层模型 |
-| TCP/IP | 传输控制协议/网际协议 | 四层模型 |
-| LAN / MAN / WAN | 局域网/城域网/广域网 | 按覆盖范围分类 |
-| DAS / NAS / SAN | 直连式/网络附加/存储区域网络 | 存储技术分类 |
-| ACID | 数据库事务四原则 | 原子性/一致性/隔离性/持久性 |
-| NoSQL | 非关系型数据库 | Not Only SQL |
+| TCP/IP (Transmission Control Protocol/Internet Protocol) | 传输控制协议/网际协议 | 四层模型 |
+| LAN (Local Area Network) / MAN (Metropolitan Area Network) / WAN (Wide Area Network) | 局域网/城域网/广域网 | 按覆盖范围分类 |
+| DAS (Direct Attached Storage) / NAS (Network Attached Storage) / SAN (Storage Area Network) | 直连式/网络附加/存储区域网络 | 存储技术分类 |
+| ACID (Atomicity/Consistency/Isolation/Durability) | 数据库事务四原则 | 原子性/一致性/隔离性/持久性 |
+| NoSQL (Not Only SQL) | 非关系型数据库 | Not Only SQL |
