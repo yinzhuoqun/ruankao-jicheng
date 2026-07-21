@@ -38,6 +38,10 @@
 | Monitor and Control Project Work | 监控项目工作 | 监控过程组，跟踪/审查/报告整体进展 |
 | Perform Integrated Change Control | 实施整体变更控制 | 监控过程组，CCB审批变更 |
 | Close Project or Phase | 结束项目或阶段 | 收尾过程组 |
+| integrating all project elements | 整合所有项目要素 | 整体管理核心动作（填空题眼） |
+| coordinating across knowledge areas | 跨知识领域协调 | 整体管理核心目的（填空题眼） |
+| developing the project charter | 制定项目章程 | 正式授权项目（填空题眼） |
+| performing integrated change control | 实施整体变更控制 | 审批变更（填空题眼） |
 
 ## 项目管理通用术语
 
@@ -72,6 +76,12 @@
 | Scope Creep | 范围蔓延 | 未经控制的范围扩大 |
 | Gold Plating | 镀金 | 团队自行添加额外功能 |
 | Requirement Traceability Matrix | 需求跟踪矩阵 | 需求到交付的跟踪表 |
+| defining and controlling scope | 定义和控制范围 | 范围管理核心动作（填空题眼） |
+| collecting requirements | 收集需求 | 范围管理第一步（填空题眼） |
+| creating the WBS | 创建WBS | 分解可交付成果（填空题眼） |
+| validating scope | 确认范围 | 客户正式验收（填空题眼） |
+| controlling scope | 控制范围 | 防止范围蔓延（填空题眼） |
+| ensuring the project includes all required work | 确保包含所有必要工作 | 100%原则（填空题眼） |
 
 ## 进度管理
 
@@ -96,6 +106,12 @@
 | Three-Point Estimating | 三点估算 | te=(O+4M+P)/6 |
 | Analogous Estimating | 类比估算 | 基于历史类似项目 |
 | Parametric Estimating | 参数估算 | 基于统计数据计算 |
+| developing and managing the project schedule | 制定和管理项目进度 | 进度管理核心动作（填空题眼） |
+| defining activities | 定义活动 | 分解为可执行活动（填空题眼） |
+| sequencing activities | 排列活动顺序 | 确定依赖关系（填空题眼） |
+| estimating activity durations | 估算活动持续时间 | 预测所需时间（填空题眼） |
+| developing the schedule | 制定进度计划 | 生成进度模型（填空题眼） |
+| controlling the schedule | 控制进度 | 监控进度偏差（填空题眼） |
 
 ## 成本管理
 
@@ -120,6 +136,11 @@
 | VAC (Variance at Completion) | 完工偏差 | BAC-EAC |
 | Management Reserve | 管理储备 | 应对未知未知风险，不为基准一部分 |
 | Contingency Reserve | 应急储备 | 应对已知风险，含在基准内 |
+| estimating and controlling costs | 估算和控制成本 | 成本管理核心动作（填空题眼） |
+| estimating costs | 估算成本 | 预测所需资源成本（填空题眼） |
+| determining the budget | 制定预算 | 汇总形成成本基准（填空题眼） |
+| controlling costs | 控制成本 | 监控成本绩效（填空题眼） |
+| measuring cost performance | 衡量成本绩效 | EVM挣值分析（填空题眼） |
 
 ## 质量管理
 
@@ -139,6 +160,12 @@
 | Flowchart | 流程图 | 过程步骤可视化 |
 | Check Sheet | 核查表 | 数据收集的表格工具 |
 | PDCA (Plan-Do-Check-Act) | 戴明环 | 持续改进模型 |
+| ensuring the project satisfies stated needs | 确保满足既定需求 | 质量管理核心目的（填空题眼） |
+| planning quality management | 规划质量管理 | 识别质量标准（填空题眼） |
+| managing quality | 管理质量 | 过程合规保证（填空题眼） |
+| controlling quality | 控制质量 | 结果合格检测（填空题眼） |
+| preventing defects over inspecting | 预防胜于检查 | 质量管理理念（填空题眼） |
+| continuous improvement | 持续改进 | PDCA理念（填空题眼） |
 
 ## 资源管理（人力资源）
 
@@ -159,6 +186,12 @@
 | Maslow's Hierarchy of Needs | 马斯洛需求层次 | 生理->安全->社交->尊重->自我实现 |
 | Herzberg's Theory | 赫兹伯格双因素理论 | 保健因素/激励因素 |
 | Expectancy Theory | 期望理论 | 激励=期望值×效价 |
+| acquiring developing and managing the team | 获取建设和管理团队 | 资源管理核心动作（填空题眼） |
+| acquiring resources | 获取资源 | 获取项目团队成员（填空题眼） |
+| developing the team | 建设团队 | 提升团队能力（填空题眼） |
+| managing the team | 管理团队 | 解决冲突跟踪绩效（填空题眼） |
+| controlling resources | 控制资源 | 监督资源使用（填空题眼） |
+| ensuring adequate resources are available | 确保资源充足可用 | 资源管理目的（填空题眼） |
 
 ## 沟通管理
 
@@ -172,6 +205,10 @@
 | Interactive Communication | 交互式沟通 | 实时双向交流（会议、电话、视频） |
 | Push Communication | 推式沟通 | 发送给需接收者（邮件、备忘录、报告） |
 | Pull Communication | 拉式沟通 | 接收者自行获取（门户网站、知识库、企业内网） |
+| developing a strategy | 制定策略 | 规划部分的核心动作（填空题眼） |
+| carrying out activities | 执行活动 | 执行部分的核心动作（填空题眼） |
+| implement the communication strategy | 落实沟通策略 | 执行活动的目标对象（填空题眼） |
+| ensure communication is effective | 确保沟通有效 | 规划策略的目的（填空题眼） |
 
 ## 风险管理
 
@@ -199,6 +236,14 @@
 | SWOT | SWOT分析 | 优势/劣势/机会/威胁 |
 | Avoid / Transfer / Mitigate / Accept | 规避/转移/减轻/接受 | 威胁应对四策略 |
 | Exploit / Share / Enhance / Accept | 开拓/分享/提高/接受 | 机会应对四策略 |
+| identifying analyzing and responding to risks | 识别分析和应对风险 | 风险管理核心动作（填空题眼） |
+| identifying risks | 识别风险 | 记录风险特征（填空题眼） |
+| performing qualitative risk analysis | 实施定性分析 | 概率影响排序（填空题眼） |
+| performing quantitative risk analysis | 实施定量分析 | 数值化分析（填空题眼） |
+| planning risk responses | 规划风险应对 | 制定应对策略（填空题眼） |
+| implementing risk responses | 实施风险应对 | 执行应对计划（填空题眼） |
+| monitoring risks | 监督风险 | 跟踪残余/次生风险（填空题眼） |
+| reducing the probability or impact | 降低概率或影响 | 减轻策略（填空题眼） |
 
 ## 采购管理
 
@@ -218,6 +263,12 @@
 | SLA (Service Level Agreement) | 服务等级协议 | 服务水平约定 |
 | Make-or-Buy Analysis | 自制或外购分析 | 采购决策工具 |
 | Source Selection Criteria | 供方选择标准 | 评估卖方的标准 |
+| acquiring products or services from outside | 从外部获取产品或服务 | 采购管理核心目的（填空题眼） |
+| planning procurement management | 规划采购管理 | 确定采购方式（填空题眼） |
+| conducting procurement | 实施采购 | 选择卖方授予合同（填空题眼） |
+| controlling procurement | 控制采购 | 监督合同履行（填空题眼） |
+| selecting the seller and awarding a contract | 选择卖方并授予合同 | 实施采购核心动作（填空题眼） |
+| managing the contract relationship | 管理合同关系 | 控制采购核心动作（填空题眼） |
 
 ## 干系人管理
 
@@ -232,6 +283,12 @@
 | Power/Interest Grid | 权力/利益方格 | 按权力和利益四象限分类管理干系人 |
 | Salience Model | 凸显模型 | 按权力/紧迫性/合法性三维分类 |
 | Stakeholder Engagement Assessment Matrix | 干系人参与评估矩阵 | 当前vs期望参与程度（不了解/抵制/中立/支持/领导） |
+| identifying and managing stakeholder expectations | 识别和管理干系人期望 | 干系人管理核心动作（填空题眼） |
+| identifying stakeholders | 识别干系人 | 记录干系人信息（填空题眼） |
+| planning stakeholder engagement | 规划干系人参与 | 制定参与策略（填空题眼） |
+| managing stakeholder engagement | 管理干系人参与 | 协同工作解决冲突（填空题眼） |
+| monitoring stakeholder engagement | 监督干系人参与 | 调整参与策略（填空题眼） |
+| increasing support and minimizing resistance | 增加支持减少阻力 | 干系人管理目的（填空题眼） |
 
 ## 组织结构与PMO
 
