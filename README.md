@@ -156,7 +156,16 @@ ruankao Day 1
 | **考试时间** | 每年上半年5月和下半年10月（2026年起）|
 | **考试形式** | 笔试（上半场75道选择题 + 下半场4道案例题） |
 | **合格标准** | 两科均为45分及以上（满分75分/科） |
-| **证书价值** | 中级职称评定、积分落户、企业资质 |
+| **证书价值** | 中级职称评定、积分落户、企业资质等 |
+
+---
+
+## 💻 软考网站信息
+| 项目 | 内容 |
+|:----|:-----|
+| **中国计算机技术职业资格网** | [https://www.ruankao.org.cn/guide/main.html](https://www.ruankao.org.cn/guide/main.html) |
+| **报名网站** | [https://bm.ruankao.org.cn/sign/welcome](https://bm.ruankao.org.cn/sign/welcome) |
+| **考试成绩查询** | [https://bm.ruankao.org.cn/query/score/main](https://bm.ruankao.org.cn/query/score/main) |
 
 ---
 
@@ -188,7 +197,8 @@ ruankao Day 1
 
 ## 🌐 下载 TRAE IDE
 
-- 去下载：https://www.trae.cn/ide/download
+- 去下载 TRAE：[https://www.trae.cn/ide/download](https://www.trae.cn/ide/download)
+- Coding Plan：[支持 GLM-5.2、Kimi-K2.7 、MiniMax-M3、DeepSeek-V4 系列](https://volcengine.com/L/xZASW0owQZY/)
 
 ---
 
