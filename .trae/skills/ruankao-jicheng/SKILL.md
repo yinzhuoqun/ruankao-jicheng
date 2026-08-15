@@ -266,7 +266,7 @@ description: "中级系统集成项目管理工程师(第3版)考试辅导。提
 - 实施整体变更控制 ★★★ 🔧 📐：
   - 变更流程 📐 🔧 ★★★：提出→评估→CCB审批→实施→验证→归档
   - CCB变更控制委员会 🔧：审批变更；项目经理可审批紧急变更；所有变更必须书面记录
-- 确认范围 ★★ vs 控制质量 ★：确认范围面向客户验收，控制质量面向标准检测
+- 确认范围 ★★ vs 控制质量 ★：确认范围面向客户验收，控制质量面向标准检测（详见 [确认范围vs控制质量](knowledge-comparisons/确认范围vs控制质量.md)）；三者对比见 [确认范围vsQAvsQC](knowledge-comparisons/确认范围vsQAvsQC.md)
 - 控制范围（防止范围蔓延 🔧）
 - 控制进度 ★★ / 控制成本 ★★★（EVM挣值分析 🔧 📐📐 ★★★，见下方公式集）
 - 控制质量（QC）🔧（七点规则：控制图连续7点在中心线同侧=失控）
@@ -402,7 +402,7 @@ description: "中级系统集成项目管理工程师(第3版)考试辅导。提
 | `study-plan/sprint.md` | Day 29–30 全真模考 + 押题速记 |
 | `learning-records/` | 每日学习归档（内容 + 题目 + 答案 + 讲评） |
 | `learning-contents/` | 每日学习资料详细（文件命名格式：`day{N}_第X章_章节名.md`，如 `day1_第1章_信息化发展.md`） |
-| `knowledge-comparisons/` | 知识点对比归纳总结（一个知识点一个文件，如 `QAvsQC.md`、`要约vs要约邀请.md`） |
+| `knowledge-comparisons/` | 知识点对比归纳总结（一个知识点一个文件，如 `QAvsQC.md`、`确认范围vs控制质量.md`、`确认范围vsQAvsQC.md`、`要约vs要约邀请.md`） |
 | `data/progress.json` | 每日学习进度记录 |
 
 ---
