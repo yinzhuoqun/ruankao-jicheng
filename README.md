@@ -203,6 +203,7 @@ ruankao Day 1
 | **中国计算机技术职业资格网** | <https://www.ruankao.org.cn/guide/main.html> |
 | **报名网站**         | <https://bm.ruankao.org.cn/sign/welcome>     |
 | **考试成绩查询**       | <https://bm.ruankao.org.cn/query/score/main> |
+| **中国人事考试网证书下载**   | <http://www.cpta.com.cn/certDown2024.html> |
 
 ***
 
@@ -228,7 +229,7 @@ ruankao Day 1
 2. 记忆口诀和答题模板仅供参考，实际考试需结合题意灵活作答
 3. 建议在考前至少完成 2 套完整模拟卷，熟悉考试节奏
 4. 学习记录会保存于本地，可随时查看历史进度
-5. 学习内容通过 模型（GLM 5.2、Deepseek v4 Pro） + 人工纠错补充知识点 形成。
+5. 学习内容通过 模型（国内 GLM、Deepseek 等系列） + 人工纠错补充知识点 形成。
 
 ***
 
@@ -245,10 +246,20 @@ ruankao Day 1
 - 支持作者喝瑞幸 ☕ ![加载中...](/images/admiring_wechat_alipay.png)
 - 提交疑问：<https://gitee.com/yinzhuoqun/ruankao-jicheng/issues>
 
+***
+
 ## 🏮 感谢
 
 - [羽仪老师（师从羽仪老师）](https://v.douyin.com/3CCpvahbhQA/)
 
 ***
 
-**祝各位考生顺利通过考试！** 🎉
+## 📚 学习网站
+- [49个活动矩阵游戏挑战](https://rk.xieboke.net/#/)
+- [文本形式学习](http://ruankao2026.zhinisuoai.vip/spm-mobile-cards_zhangjie.html)
+
+***
+
+**祝各位同学顺利通过考试！** 🎉
+
+
