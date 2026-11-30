@@ -233,10 +233,11 @@ ruankao Day 1
 
 ***
 
-## 🌐 下载 TRAE IDE
+## 🌐 下载 TRAE/WORKBUDDY IDE
 
-- 去下载 TRAE：<https://www.trae.cn/ide/download>
+- 去下载 TRAE：<https://www.trae.cn/events/code-fission/TDGUGQVHNG25?utm_source=copy_link&utm_medium=code_fission>
 - Coding Plan：[支持 GLM-5.2、Kimi-K2.7 、MiniMax-M3、DeepSeek-V4 系列](https://volcengine.com/L/xZASW0owQZY/)
+- 去下载 WORKBUDDY：<https://www.workbuddy.cn/events/invite?inviteCode=58tf3d2qf5lh>
 
 ***
 
